@@ -40,6 +40,7 @@ realizar consultas sobre las mediciones registradas.
 - Docker y Docker Compose
 - Python
 - PyMongo
+- pandas
 - Jupyter Notebook
 
 ## 4. Estructura del proyecto
@@ -194,6 +195,16 @@ notebooks/demonstration.ipynb
 
 Ejecutar las celdas en orden para realizar las operaciones CRUD
 y las consultas correspondientes al caso de uso.
+
+### 7.7. Contenido del notebook
+
+| Apartado | Contenido |
+|---|---|
+| 1. Conexión | Conexión con PyMongo y comprobación con `ping`. |
+| 2. Estructura y carga | Generación y carga de datos, índices y modelo de datos. |
+| 3. CRUD | Inserción, consulta, actualización y borrado con la estación de prueba `EST-999`. |
+| 4. Consultas | Respuesta a las cuatro preguntas del caso de uso. |
+| 5. Funcionalidad propia | Pipeline de agregación y efecto de los índices en las consultas. |
 
 ## 8. Conexión a MongoDB
 
